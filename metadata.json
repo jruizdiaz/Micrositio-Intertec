@@ -1,0 +1,5 @@
+{
+  "name": "Visualizador Vitivinícola Interactivo",
+  "description": "Una aplicación web interactiva que explora el proceso de vitivinicultura, visualiza datos de producción y exportación a través de dashboards, y muestra un mapa de bodegas en la región de Cuyo, inspirada en un diagrama de pizarra.",
+  "requestFramePermissions": []
+}
